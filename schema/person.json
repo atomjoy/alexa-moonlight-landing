@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "url": "https://example.com",
+  "name": "Alexa Moonlight",
+  "alternateName": "Alexandra Moonlight",
+  "familyName": "Moonlight",
+  "nationality": "USA",
+  "birthDate": "2016-01-01",
+  "email": "email@example.com",
+  "brand": "Alexa Moonlight",
+  "knowsAbout": "Dj, girl, model from US.",
+  "jobTitle": "CEO",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Alexa Moonlight Copr"
+  },
+  "description": "Defender of Truth",
+  "sameAs": [
+    "https://youtube.com/@username",
+    "https://tiktok.com/@username",
+    "https://facebook.com/username",
+    "https://instagram.com/username",
+    "https://example.com"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "USA",
+    "addressRegion": "California",
+    "postalCode": "00100",
+    "streetAddress": "Cherry",
+    "email": "mail@example.com",
+    "telephone": "+1-100-200-300"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "Customer service",
+    "telephone": "+1-100-200-300",
+    "email": "contact@example.com"
+  },
+  "image": "https://example.com/images/image.webp",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://example.com/images/icon.webp",
+    "@context": "http://schema.org",
+    "width": "512"
+  },
+  "hasPart": [
+    {
+      "@type": "Article",
+      "headline": "Things to see in NJ",
+      "url": "https://example.com/things-to-see-nj",
+      "datePublished": "2014-02-23T18:34:00Z",
+      "author": {
+        "@id": "#main-author"
+      }
+    }
+  ],
+  "identifier": "1",
+  "interactionStatistic": [
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/FollowAction",
+      "userInteractionCount": 100000
+    },
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/LikeAction",
+      "userInteractionCount": 500000
+    }
+  ],
+  "agentInteractionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": "https://schema.org/WriteAction",
+    "userInteractionCount": 346
+  }
+}
