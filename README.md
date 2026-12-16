@@ -5,7 +5,6 @@ Turn your basic bio link into a sleek, high-converting personal hub. Alexa Moonl
 Key Features:
 - Conversion-Focused Layout: Strategically designed to guide your followers straight to your exclusive content, tip jars, and primary social channels.
 - 100% Mobile-Optimized: Built for seamless browsing on smartphones, ensuring a smooth experience for traffic coming from Instagram, TikTok, and X.
-- Easy Customization: Effortlessly swap out photos, fonts, colors, and button links to match your personal aesthetic—no coding skills required.
 - Clean & Modern Aesthetic: A refined, eye-catching design that builds trust and makes your profile stand out from generic link trees.
 
 What’s Included:
