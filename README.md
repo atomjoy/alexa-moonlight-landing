@@ -13,4 +13,7 @@ What’s Included:
 - Ready-to-use Link-in-Bio landing page template.
 - Dedicated sections for your profile bio, featured call-to-action buttons, and social media icons.
 
+Optional addons:
+- Stripe donations page with subscriptions (multiple currency).
+
 <img src="https://raw.githubusercontent.com/atomjoy/alexa-moonlight-landing/refs/heads/main/screenshots/screen-website.png" width="100%"/>
